@@ -71,7 +71,16 @@ The objective is to understand how SQL queries are processed internally by a dat
 - Cost-based query optimization
 - Query performance comparison
 - PostgreSQL integration
+## Project Screenshots
 
+### Lexer Output
+![Lexer Output](screenshots/sqlopt1.png)
+
+### Parser Output
+![Parser Output](screenshots/sqlopt2.png)
+
+### Optimizer Output
+![Optimizer Output](screenshots/sqlopt3.png)
 ## Author
 
 **Sai Santhosh**

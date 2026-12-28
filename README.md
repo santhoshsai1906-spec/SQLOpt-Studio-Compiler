@@ -1,8 +1,9 @@
 # SQLOpt Studio – SQL Query Compiler and Optimizer
 
-A SQL Query Compiler and Optimizer developed in C that processes SQL queries through different compiler stages and performs logical query optimization.
+A C-based SQL Query Compiler and Optimizer that processes SQL queries through multiple compiler stages and performs logical query optimization.
 
 ## Features
+
 - SQL lexical analysis
 - Recursive-descent syntax parsing
 - Semantic analysis and validation
@@ -11,38 +12,68 @@ A SQL Query Compiler and Optimizer developed in C that processes SQL queries thr
 - Query optimization analysis
 - Error detection and reporting
 
-## Architecture
-
-SQL Query → Lexer → Parser → Semantic Analyzer → Logical Plan → Query Optimizer
-
-## Technologies
-- C Programming Language
-- GCC Compiler
-- Git and GitHub
-
-## How to Run
-
-1. Clone the repository.
-2. Compile the source files using GCC.
-3. Run the generated executable.
-4. Enter a supported SQL query.
-
-## Project Goal
-
-To demonstrate how database query compilers process SQL statements and optimize query execution plans.
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[SQL Query Input] --> B[Lexical Analyzer]
-    B --> C[Syntax Parser]
-    C --> D[Semantic Analyzer]
-    D --> E[Logical Plan Generator]
-    E --> F[Query Optimizer]
-    F --> G[Optimized Query Plan]
+    A["SQL Query Input"] --> B["Lexical Analyzer"]
+    B --> C["Syntax Parser"]
+    C --> D["Semantic Analyzer"]
+    D --> E["Logical Plan Generator"]
+    E --> F["Query Optimizer"]
+    F --> G["Optimized Query Plan"]
+```
+
+## Technologies Used
+
+- C Programming Language
+- GCC Compiler
+- Git
+- GitHub
+
+## Project Structure
+
+```text
+SQLOpt-Studio/
+├── main.c
+├── lexer.c
+├── lexer.h
+├── parser.c
+├── parser.h
+├── semantic.c
+├── semantic.h
+├── catalog.c
+├── catalog.h
+├── logical_plan.c
+├── logical_plan.h
+├── optimizer.c
+├── optimizer.h
+├── tests/
+└── README.md
+```
+
+## How to Run
+
+1. Clone this repository.
+2. Open the project directory.
+3. Compile the C source files using GCC.
+4. Run the generated executable.
+5. Enter a supported SQL query.
+
+## Project Objective
+
+The objective is to understand how SQL queries are processed internally by a database compiler, from lexical analysis and syntax parsing to semantic validation, logical planning, and query optimization.
+
+## Future Enhancements
+
+- Interactive web-based SQL editor
+- Query execution plan visualization
+- Cost-based query optimization
+- Query performance comparison
+- PostgreSQL integration
 
 ## Author
 
-Sai Santosh
+**Sai Santhosh**
 
-GitHub: https://github.com/santhoshsai1906-spec
+GitHub: [santhoshsai1906-spec](https://github.com/santhoshsai1906-spec)

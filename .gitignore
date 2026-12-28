@@ -1,0 +1,18 @@
+# Compiled binaries
+sqlopt
+sqlopt.exe
+*.o
+
+# Python / frontend environments (for planned web app)
+__pycache__/
+.venv/
+venv/
+node_modules/
+dist/
+.env
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

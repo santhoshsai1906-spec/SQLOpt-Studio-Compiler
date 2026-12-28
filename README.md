@@ -30,6 +30,16 @@ SQL Query → Lexer → Parser → Semantic Analyzer → Logical Plan → Query 
 ## Project Goal
 
 To demonstrate how database query compilers process SQL statements and optimize query execution plans.
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[SQL Query Input] --> B[Lexical Analyzer]
+    B --> C[Syntax Parser]
+    C --> D[Semantic Analyzer]
+    D --> E[Logical Plan Generator]
+    E --> F[Query Optimizer]
+    F --> G[Optimized Query Plan]
 
 ## Author
 
